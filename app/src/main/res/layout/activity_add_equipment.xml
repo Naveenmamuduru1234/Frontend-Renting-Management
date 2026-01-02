@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F7F9"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Upload Image Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/imgEquipment"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_upload"
+                android:background="@drawable/bg_circle_upload"
+                android:padding="24dp"
+                android:contentDescription="Upload Image"/>
+        </LinearLayout>
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etName"
+                android:hint="Equipment Name"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etSpecification"
+                android:hint="Specification"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etType"
+                android:hint="Type (Tractor, Harvester)"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etPrice"
+                android:hint="Price per Hour"
+                android:inputType="numberDecimal"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etAvailability"
+                android:hint="Availability"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etYear"
+                android:hint="Year"
+                android:inputType="number"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etModel"
+                android:hint="Model"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etFuel"
+                android:hint="Fuel Type"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etPower"
+                android:hint="Power"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etInsurance"
+                android:hint="Insurance"
+                style="@style/InputField"/>
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:hint="Description"
+                android:minLines="3"
+                android:gravity="top"
+                style="@style/InputField"/>
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:text="Add Equipment"
+                android:background="@drawable/bg_button"
+                android:textColor="#FFFFFF"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

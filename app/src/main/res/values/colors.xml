@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#16A34A</color>
+    <color name="available_text_color">#16A34A</color>
+    <color name="unavailable_text_color">#DC2626</color>
+    <color name="booked_text_color">#DC2626</color>
+</resources>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Equipmentrental" 
+        tools:targetApi="31">
+
+        <!-- Onboarding Screen (NEW LAUNCHER) -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other Activities -->
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".CategoriesActivity" android:exported="false" /> 
+        <activity android:name=".EquipmentListActivity" android:exported="false" />
+        <activity android:name=".TractorListActivity" android:exported="false" />
+        <activity android:name=".SelectTimeSlotActivity" android:exported="false" />
+        <activity android:name=".AllEquipmentActivity" android:exported="false" /> 
+        <activity android:name=".OwnerHomeActivity" android:exported="false" />
+        <activity android:name=".AddEquipmentActivity" android:exported="false" />
+        <activity android:name=".MyEquipmentActivity" android:exported="false" />
+        <activity android:name=".EquipmentDetailActivity" android:exported="false" />
+        <activity android:name=".AddOperatorActivity" android:exported="false" />
+        <activity android:name=".RegisterActivity" android:exported="false" />
+        <activity android:name=".BookingHistoryActivity" android:exported="false" />
+        <activity android:name=".TermsConditionsActivity" android:exported="false" />
+        <activity android:name=".OperatorBookingActivity" android:exported="false" />
+        <activity android:name=".AvailableOperatorsActivity" android:exported="false" />
+        <activity android:name=".OperatorDetailActivity" android:exported="false" />
+        <activity android:name=".BookingSummaryActivity" android:exported="false" />
+        <activity android:name=".BookingConfirmationActivity" android:exported="false" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".BookingRequestsActivity" android:exported="false" />
+        <activity android:name=".AISupportActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".LanguageSelectionActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" />
+        <activity android:name=".BookingTrackingActivity" android:exported="false" />
+        
+        <!-- New Insurance Features -->
+        <activity android:name=".InsuranceActivity" android:exported="false" />
+        <activity android:name=".AddInsuranceActivity" android:exported="false" />
+        
+        <!-- Privacy Policy -->
+        <activity android:name=".PrivacyPolicyActivity" android:exported="false" />
+        
+        <!-- Forgot Password Flow -->
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".OTPVerificationActivity" android:exported="false" />
+        <activity android:name=".ResetPasswordActivity" android:exported="false" />
+        
+        <!-- Analytics -->
+        <activity android:name=".AnalyticsActivity" android:exported="false" />
+        
+        <!-- Wallet & Payments -->
+        <activity android:name=".WalletActivity" android:exported="false" />
+        <activity android:name=".PaymentActivity" android:exported="false" />
+        
+        <!-- Rating -->
+        <activity android:name=".RatingActivity" android:exported="false" />
+        
+        <!-- Notification Settings -->
+        <activity android:name=".NotificationSettingsActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

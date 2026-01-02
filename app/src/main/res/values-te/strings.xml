@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">అగ్రో రెంట్</string>
+    
+    <!-- Common -->
+    <string name="home">హోమ్</string>
+    <string name="dashboard">డాష్‌బోర్డ్</string>
+    <string name="profile">ప్రొఫైల్</string>
+    <string name="settings">సెట్టింగ్‌లు</string>
+    <string name="support">సపోర్ట్</string>
+    <string name="save">సేవ్</string>
+    <string name="cancel">రద్దు</string>
+    <string name="submit">సమర్పించు</string>
+    <string name="confirm">నిర్ధారించు</string>
+    
+    <!-- Authentication -->
+    <string name="login">లాగిన్</string>
+    <string name="register">రిజిస్టర్</string>
+    <string name="email">ఈమెయిల్</string>
+    <string name="password">పాస్‌వర్డ్</string>
+    <string name="phone_number">ఫోన్ నంబర్</string>
+    
+    <!-- Equipment -->
+    <string name="equipment">పరికరాలు</string>
+    <string name="book_now">ఇప్పుడే బుక్ చేయండి</string>
+    <string name="available">అందుబాటులో ఉంది</string>
+    <string name="price_per_hour">గంటకు ధర</string>
+    <string name="specifications">స్పెసిఫికేషన్లు</string>
+    <string name="description">వివరణ</string>
+    
+    <!-- Booking -->
+    <string name="booking">బుకింగ్</string>
+    <string name="bookings">బుకింగ్‌లు</string>
+    <string name="booking_confirmed">బుకింగ్ నిర్ధారించబడింది</string>
+    <string name="booking_history">బుకింగ్ చరిత్ర</string>
+    <string name="select_date">తేదీ ఎంచుకోండి</string>
+    <string name="select_time">సమయం ఎంచుకోండి</string>
+    
+    <!-- Operator -->
+    <string name="operator">ఆపరేటర్</string>
+    <string name="experience">అనుభవం</string>
+    <string name="rating">రేటింగ్</string>
+    <string name="reviews">సమీక్షలు</string>
+    <string name="select_operator">ఆపరేటర్‌ను ఎంచుకోండి</string>
+    
+    <!-- Settings -->
+    <string name="notifications">నోటిఫికేషన్లు</string>
+    <string name="language">భాష</string>
+    <string name="change_password">పాస్‌వర్డ్ మార్చండి</string>
+    <string name="privacy_policy">గోప్యతా విధానం</string>
+    <string name="terms_conditions">నిబంధనలు</string>
+    <string name="about">గురించి</string>
+    <string name="delete_account">ఖాతా తొలగించు</string>
+    
+    <!-- Profile -->
+    <string name="edit_profile">ప్రొఫైల్ సవరించు</string>
+    <string name="full_name">పూర్తి పేరు</string>
+    <string name="location">స్థానం</string>
+    <string name="farm_size">వ్యవసాయ భూమి పరిమాణం</string>
+    <string name="crops_grown">పండించే పంటలు</string>
+    <string name="save_changes">మార్పులు సేవ్ చేయండి</string>
+    
+    <!-- Help -->
+    <string name="help_support">సహాయం &amp; సపోర్ట్</string>
+    <string name="emergency">అత్యవసరం</string>
+</resources>

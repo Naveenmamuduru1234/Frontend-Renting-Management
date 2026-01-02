@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA"
+    tools:context=".AddOperatorActivity">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="Add New Operator"
+        app:navigationIcon="@drawable/ic_back" />
+
+    <!-- Input Fields -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etOperatorName"
+            style="@style/InputField"
+            android:hint="Operator Name *" />
+
+        <EditText
+            android:id="@+id/etExperience"
+            style="@style/InputField"
+            android:hint="Experience (e.g., 5 years)" />
+
+        <EditText
+            android:id="@+id/etSpecification"
+            style="@style/InputField"
+            android:hint="Specification (e.g., Tractor, Harvester)" />
+
+        <EditText
+            android:id="@+id/etAvailability"
+            style="@style/InputField"
+            android:hint="Availability (e.g., Mon-Fri)" />
+
+        <Button
+            android:id="@+id/btnSaveOperator"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#16A34A"
+            android:text="Save Operator"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

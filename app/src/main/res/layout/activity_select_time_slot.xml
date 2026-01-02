@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".SelectTimeSlotActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/ic_back"
+        app:title="Select Time Slot" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar"
+        android:layout_above="@+id/btnContinue">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Select Date -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/TimeSlotCard">
+                <LinearLayout style="@style/TimeSlotCardContent">
+                    <TextView
+                        style="@style/TimeSlotCardTitle"
+                        android:text="Select Date"
+                        app:drawableStartCompat="@drawable/ic_calendar" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/dateChipGroup"
+                        style="@style/TimeSlotChipGroup">
+                        <!-- Date chips will be added dynamically -->
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Select Time -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/TimeSlotCard">
+                <LinearLayout style="@style/TimeSlotCardContent">
+                    <TextView
+                        style="@style/TimeSlotCardTitle"
+                        android:text="Select Time"
+                        app:drawableStartCompat="@drawable/ic_time" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/timeChipGroup"
+                        style="@style/TimeSlotChipGroup">
+                        <!-- Time chips will be added dynamically -->
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Duration -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/TimeSlotCard">
+                <LinearLayout style="@style/TimeSlotCardContent">
+                    <TextView
+                        style="@style/TimeSlotCardTitle"
+                        android:text="Duration" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/durationChipGroup"
+                        style="@style/TimeSlotChipGroup">
+                        <!-- Duration chips will be added dynamically -->
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:backgroundTint="#16A34A"
+        android:text="Continue"
+        app:cornerRadius="12dp" />
+
+</RelativeLayout>

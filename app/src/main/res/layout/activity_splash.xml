@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_green_gradient">
+
+    <!-- Skip -->
+    <TextView
+        android:id="@+id/tvSkip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skip"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="20dp"/>
+
+    <!-- Center Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/ic_tractor"
+            android:background="@drawable/bg_white_rounded"
+            android:padding="28dp"/>
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:text="Rent Equipment\nEasily"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:layout_marginTop="14dp"
+            android:text="Access agricultural equipment\nwhenever you need them"
+            android:textColor="#E8F5E9"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:layout_marginTop="40dp"
+            android:layout_width="260dp"
+            android:layout_height="52dp"
+            android:text="Next"
+            android:textColor="@color/green"
+            android:background="@drawable/bg_button_white"/>
+    </LinearLayout>
+
+</RelativeLayout>
